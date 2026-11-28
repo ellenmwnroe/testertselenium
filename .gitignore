@@ -1,0 +1,12 @@
+# Perfis do navegador criados pelas execuções
+perfil-navegador/
+perfil-inspecao/
+perfil-copia/
+
+# Saídas de execução
+evidencias/
+resultado.txt
+elementos.txt
+
+__pycache__/
+*.pyc
